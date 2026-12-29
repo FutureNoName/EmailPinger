@@ -1,0 +1,28 @@
+# Build and test output
+bin/
+obj/
+publish/
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+
+# Editors
+.editorconfig
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Logs, results, certificates and keys
+*.log
+*.jsonl
+*.pem
+*.pfx
+*.key
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini

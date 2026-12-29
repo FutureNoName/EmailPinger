@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmailPinger.Cli/EmailPinger.Cli.csproj" />
+  <Project Path="EmailPinger.Core/EmailPinger.Core.csproj" />
+  <Project Path="EmailPinger.Core.Tests/EmailPinger.Core.Tests.csproj" />
+  <Project Path="EmailPinger.IntegrationTests/EmailPinger.IntegrationTests.csproj" />
+</Solution>

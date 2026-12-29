@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "All servers": {
+      "commandName": "Project",
+      "commandLineArgs": "--verbose"
+    },
+    "France": {
+      "commandName": "Project",
+      "commandLineArgs": "--country FR --verbose"
+    },
+    "Russia incl. MX": {
+      "commandName": "Project",
+      "commandLineArgs": "--country RU --mx --verbose"
+    }
+  }
+}
